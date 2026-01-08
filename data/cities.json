@@ -1,0 +1,88 @@
+{
+  "cities": [
+    {
+      "cityName": "Paris",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2026-01-01T14:24:59.078Z",
+      "notes": "This is the best city ",
+      "position": {
+        "lat": "48.84813111015732",
+        "lng": "2.3510742187500004"
+      },
+      "id": 98443198
+    },
+    {
+      "cityName": "Dublin",
+      "country": "Ireland",
+      "emoji": "🇮🇪",
+      "date": "2025-01-03T14:58:20.000Z",
+      "notes": "It was one of the coldest cities I've ever been to, mamaaa scaryy",
+      "position": {
+        "lat": "53.35555710522891",
+        "lng": "-6.218261718750001"
+      },
+      "id": 98443200
+    },
+    {
+      "cityName": "Moscow",
+      "country": "Russian Federation (the)",
+      "emoji": "🇷🇺",
+      "date": "2026-01-03T14:59:36.743Z",
+      "notes": "I was there for 5 days only",
+      "position": {
+        "lat": "55.77169881690887",
+        "lng": "37.66113281250001"
+      },
+      "id": 98443201
+    },
+    {
+      "cityName": "Tashkent",
+      "country": "Uzbekistan",
+      "emoji": "🇺🇿",
+      "date": "2026-01-03T15:47:43.605Z",
+      "notes": "",
+      "position": {
+        "lat": "41.24075727473697",
+        "lng": "69.30175781250001"
+      },
+      "id": 98443203
+    },
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2026-01-05T13:08:24.060Z",
+      "notes": "I loved it a lot",
+      "position": {
+        "lat": "38.72540720702041",
+        "lng": "-9.144744953489848"
+      },
+      "id": 98443204
+    },
+    {
+      "cityName": "Terni",
+      "country": "Italy",
+      "emoji": "🇮🇹",
+      "date": "2026-01-08T08:57:10.165Z",
+      "notes": "12345",
+      "position": {
+        "lat": "42.608776877691994",
+        "lng": "12.660964894264254"
+      },
+      "id": 98443205
+    },
+    {
+      "cityName": "Domps",
+      "country": "France",
+      "emoji": "🇫🇷",
+      "date": "2026-01-08T08:58:30.518Z",
+      "notes": "",
+      "position": {
+        "lat": "45.643163530759665",
+        "lng": "1.7150162478240105"
+      },
+      "id": 98443206
+    }
+  ]
+}
